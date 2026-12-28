@@ -1,0 +1,27 @@
+# BK Reviews
+
+> Ferramenta e extensão de navegador para importar, gerar e exibir avaliações de clientes em lojas virtuais e operações de dropshipping.
+
+## Sobre a BK Reviews
+
+A BK Reviews é uma plataforma e extensão para Google Chrome voltada a lojistas de e-commerce e dropshipping. Permite importar avaliações com fotos e vídeos de marketplaces e outros sites em menos de 1 minuto, gerar comentários com IA, personalizar widgets de exibição, gerenciar perguntas e respostas (Q&A), montar vitrine de depoimentos e automatizar pedidos de avaliação por e-mail pós-compra (recurso de e-mail disponível para lojas Shopify).
+
+## Plataformas e Compatibilidade
+
+- **Aplicativos e plugins para lojas virtuais:** Shopify, Nuvemshop, Wix, Yampi, Loja Integrada, Tray e WooCommerce (além de compatibilidade com checkouts/plataformas como Cartpanda e LPQV).
+- **Marketplaces e sites de importação:** AliExpress, Shopee, Shein, Temu, Amazon, Mercado Livre, Alibaba e eBay.
+- **Apps de reviews compatíveis para importação:** Loox, Areviews, Ryviu, AliReviews, A2 Reviews, Lai, Automizely, Zegsu, Trustoo, Avaliações P., Judge.me, Lily Reviews, Wix Reviews e Fera Reviews.
+
+## Planos Disponíveis (via checkout Kiwify)
+
+- **Plano Mensal:** R$ 39,90/mês — https://pay.kiwify.com.br/Vn175iM?afid=eIJDyeYO
+- **Plano Trimestral:** R$ 89,90/trimestre (equivalente a R$ 29,90/mês) — https://pay.kiwify.com.br/AZxjfAC?afid=eIJDyeYO
+- **Plano Anual:** R$ 259,90/ano (equivalente a R$ 21,60/mês) — https://pay.kiwify.com.br/98J20Dg?afid=eIJDyeYO
+
+Forma de pagamento aceita: cartão de crédito.
+Garantia: 7 dias incondicionais a partir da primeira compra.
+Extensão oficial no Google Chrome: https://chrome.google.com/webstore/detail/bk-reviews/mjackmipnhegkhekpebhmnkhkaojdldn?hl=pt-br
+
+## Transparência
+
+Este site (https://bkreviews.app.br/) atua como afiliado da BK Reviews. Podemos receber comissão pelas assinaturas realizadas por meio dos links disponíveis, sem custo adicional para o comprador.
